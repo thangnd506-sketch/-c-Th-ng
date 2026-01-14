@@ -1,0 +1,7 @@
+{
+  "name": "Vietnam Explorer Python Edition",
+  "description": "A high-performance Python-based interactive travel platform for Vietnam using Streamlit and Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
